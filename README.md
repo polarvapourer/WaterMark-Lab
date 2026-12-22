@@ -29,6 +29,11 @@ You need Python 3.15 (tested on 3.15.3). No other packages are needed to run it.
 
     python main.py
 
+## Downloads
+
+- [Download Watermark-Lab.exe](https://github.com/polarvapourer/WaterMark-Lab/releases/download/v1.0.0/Watermark-Lab.exe)
+- [View the latest release](https://github.com/polarvapourer/WaterMark-Lab/releases/latest)
+
 ## Test
 
     python -m unittest
@@ -40,7 +45,7 @@ You need Python 3.15 (tested on 3.15.3). No other packages are needed to run it.
     .venv\Scripts\python -m unittest
     .venv\Scripts\python -m PyInstaller --onefile --name WatermarkLab --icon assets/watermark-lab.ico --add-data "assets/watermark-lab.ico;assets" main.py
 
-The program appears at dist\WatermarkLab.exe. It is not code-signed, so Windows SmartScreen may warn. A ready-built copy, if published, is on the Releases page of this repository.
+The program appears at dist\WatermarkLab.exe. It is not code-signed, so Windows SmartScreen may warn. The ready-built copy is available on the [Releases page](https://github.com/polarvapourer/WaterMark-Lab/releases/latest).
 
 ## References
 
@@ -50,4 +55,4 @@ This project is inspired by that paper. It does not reproduce its experiments an
 
 ## License
 
-MIT. See the LICENSE file.
+MIT. See the [LICENSE](https://github.com/polarvapourer/WaterMark-Lab/blob/main/LICENSE) file.
